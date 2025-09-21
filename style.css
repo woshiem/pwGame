@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+*,
+*::before,
+*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: 0;
+}
+
+a,
+a:link,
+a:visited{
+    text-decoration: none;
+    outline: none;
+    border: none;
+}
+
+ul,
+li{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+section,
+span,
+p{
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+}
+img {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+input{
+    outline: none;
+    border: none;
+}
+
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]:focus{
+    -webkit-appearance: none;
+    margin: 0;
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+/*sıfırlama kodları*/
+
+
+body{
+        font-family: "Poppins", sans-serif;
+        background-color: #121212;
+        color: white;
+}
+main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.input-area{
+    display: flex;
+    flex-direction: column;
+    margin-top: 30%;
+    gap: 40px;
+}
+
+.input-area input{
+    font-size: 2rem;
+    border-radius: 20px;
+    padding: 0 20px;
+    background-color: rgb(225, 210, 48);
+    color: #161616;
+}
+
+.interact{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+#submitBtn{
+    border-radius: 60px;
+    background-color: rgb(225, 210, 48);
+    color: #161616;
+    padding: 10px;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+.result-area{
+    display: flex;
+    flex-direction: column;
+}
+
+.rule-img-area {
+    display: none; 
+    margin-top: 10px; 
+    text-align: center;
+}
+
+.rule-img-area img {
+    border: 2px solid #fff;
+    border-radius: 10px;
+    display: block; 
+    margin: 10px auto 0 auto; 
+}
+
+
+/*asagisi jumpscare kodlari. onemi yok*/
+@keyframes epilepsyFlash {
+    0%   { background-color: white; filter: invert(0); }
+    10%  { background-color: red; filter: invert(1); }
+    20%  { background-color: blue; filter: invert(0); }
+    30%  { background-color: yellow; filter: invert(1); }
+    40%  { background-color: magenta; filter: invert(0); }
+    50%  { background-color: lime; filter: invert(1); }
+    60%  { background-color: cyan; filter: invert(0); }
+    70%  { background-color: orange; filter: invert(1); }
+    80%  { background-color: violet; filter: invert(0); }
+    90%  { background-color: black; filter: invert(1); }
+    100% { background-color: white; filter: invert(0); }
+}
+
+#jumpscare {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: epilepsyFlash 1s infinite;
+}
+
+#jumpscare img {
+    width: 200vw; 
+    height: 200vh;
+    object-fit: cover; 
+    transform: scale(1.5) rotate(1deg); 
+    filter: grayscale(0%) contrast(200%);
+    animation: zoomShake 0.1s infinite alternate;
+}
+
+
+@keyframes zoomShake {
+    0% { transform: scale(1.5) rotate(0.5deg) translate(2px, 2px); }
+    100% { transform: scale(1.6) rotate(-0.5deg) translate(-2px, -2px); }
+}
+
+
